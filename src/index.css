@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --accent: #2563eb;
+  --muted: #6b7280;
+  --bg: #f3f4f6;
+  --card: #ffffff;
+}
+
+/* Global layout */
+body { @apply bg-gray-100 text-gray-900 antialiased; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.container { max-width: 1200px; margin-left: auto; margin-right: auto; padding-left: 16px; padding-right: 16px; }
+
+/* Header */
+.site-header { background: var(--card); border-bottom: 1px solid rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 40; }
+.brand { color: var(--accent); font-weight: 800; font-size: 20px; letter-spacing: -0.02em; }
+.nav-link { color: #111827; font-weight: 500; }
+
+/* Hero */
+.hero-title { font-size: 44px; line-height: 1.02; font-weight: 800; }
+.hero-graphic { width: 420px; height: 280px; border-radius: 18px; background: linear-gradient(135deg,#fff,#e6f0ff); box-shadow: 0 14px 30px rgba(16,24,40,0.06); }
+
+/* Cards and courses */
+.card { background: var(--card); border-radius: 14px; box-shadow: 0 8px 30px rgba(2,6,23,0.06); }
+
+/* Testimonials carousel */
+.testimonial { transition: transform .36s ease, opacity .36s ease; }
+
+/* Footer */
+.site-footer { color: #6b7280; }
+@keyframes float { from { transform: translateY(0);} 50% { transform: translateY(-6px);} to { transform: translateY(0);} }
+
+/* Responsive tweaks */
+@media (max-width: 768px){ .hero-title { font-size: 28px; } .hero-graphic{ width:100%; height:200px;} }
